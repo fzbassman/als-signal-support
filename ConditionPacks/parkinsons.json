@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "parkinsons",
   "displayName": "Parkinson's",
@@ -13,7 +13,10 @@
     "outlook": "Symptoms generally progress over years, but the pattern and response to treatment vary. Many people initially respond well to treatment and have a normal or near-normal life expectancy, although increasing assistance and vulnerability to complications may develop later.",
     "reviewed": "2026-08-01",
     "sources": [
-      {"name": "NHS: Parkinson's disease", "url": "https://www.nhs.uk/conditions/parkinsons-disease/"}
+      {
+        "name": "NHS: Parkinson's disease",
+        "url": "https://www.nhs.uk/conditions/parkinsons-disease/"
+      }
     ]
   },
   "trialTerms": [
@@ -59,47 +62,155 @@
       "id": "clinicalTrials",
       "heading": "Clinical trials",
       "description": "Registered Parkinson's disease studies, including recruitment, study progress and reported results. A listing does not indicate eligibility or that a study is recommended.",
-      "terms": ["clinical trial", "clinical study", "recruiting", "enrollment", "participant", "investigational", "ClinicalTrials.gov"]
+      "terms": [
+        "clinical trial",
+        "clinical study",
+        "recruiting",
+        "enrollment",
+        "participant",
+        "investigational",
+        "ClinicalTrials.gov"
+      ]
     },
     {
       "id": "treatments",
       "heading": "Treatment and management",
       "description": "Medicines, deep brain stimulation, exercise, rehabilitation and supportive therapies used to manage Parkinson's symptoms.",
-      "terms": ["treatment", "therapy", "levodopa", "carbidopa", "dopamine agonist", "MAO-B inhibitor", "COMT inhibitor", "amantadine", "deep brain stimulation", "DBS", "focused ultrasound", "physiotherapy", "physical therapy", "occupational therapy", "speech therapy", "exercise", "medication management"]
+      "terms": [
+        "treatment",
+        "therapy",
+        "levodopa",
+        "carbidopa",
+        "dopamine agonist",
+        "MAO-B inhibitor",
+        "COMT inhibitor",
+        "amantadine",
+        "deep brain stimulation",
+        "DBS",
+        "focused ultrasound",
+        "physiotherapy",
+        "physical therapy",
+        "occupational therapy",
+        "speech therapy",
+        "exercise",
+        "medication management"
+      ]
     },
     {
       "id": "research",
       "heading": "Parkinson's research",
       "description": "Research into dopamine, alpha-synuclein, progression, biomarkers, neuroprotection and new approaches to care and treatment.",
-      "terms": ["research", "study", "scientist", "biomarker", "alpha-synuclein", "synuclein", "Lewy body", "dopamine neuron", "neuroprotection", "disease-modifying", "PPMI", "stem cell", "gene therapy"]
+      "terms": [
+        "research",
+        "study",
+        "scientist",
+        "biomarker",
+        "alpha-synuclein",
+        "synuclein",
+        "Lewy body",
+        "dopamine neuron",
+        "neuroprotection",
+        "disease-modifying",
+        "PPMI",
+        "stem cell",
+        "gene therapy"
+      ]
     },
     {
       "id": "genetics",
       "heading": "Genetics and diagnosis",
       "description": "Genetic contributors, testing, biomarkers and diagnostic research for Parkinson's disease and related parkinsonism.",
-      "terms": ["genetic testing", "gene variant", "familial Parkinson", "LRRK2", "GBA1", "SNCA", "PRKN", "PARK2", "PINK1", "PARK7", "DJ-1", "VPS35", "diagnosis", "DaTscan", "dopamine transporter scan"]
+      "terms": [
+        "genetic testing",
+        "gene variant",
+        "familial Parkinson",
+        "LRRK2",
+        "GBA1",
+        "SNCA",
+        "PRKN",
+        "PARK2",
+        "PINK1",
+        "PARK7",
+        "DJ-1",
+        "VPS35",
+        "diagnosis",
+        "DaTscan",
+        "dopamine transporter scan"
+      ]
     },
     {
       "id": "livingWithAls",
       "heading": "Living with Parkinson's",
       "description": "Daily life with movement and non-movement symptoms, including exercise, communication, sleep, work, driving and wellbeing.",
-      "terms": ["living with Parkinson", "quality of life", "daily living", "mobility", "freezing of gait", "falls", "sleep", "fatigue", "constipation", "speech", "swallowing", "mental health", "depression", "anxiety", "driving", "work", "self-management"]
+      "terms": [
+        "living with Parkinson",
+        "quality of life",
+        "daily living",
+        "mobility",
+        "freezing of gait",
+        "falls",
+        "sleep",
+        "fatigue",
+        "constipation",
+        "speech",
+        "swallowing",
+        "mental health",
+        "depression",
+        "anxiety",
+        "driving",
+        "work",
+        "self-management"
+      ]
     },
     {
       "id": "caregiving",
       "heading": "Care partners and support",
       "description": "Practical and emotional information for care partners, including respite, home support, coordinated and palliative care.",
-      "terms": ["care partner", "caregiver", "caregiving", "carer", "family support", "respite", "support group", "home care", "palliative care", "helpline"]
+      "terms": [
+        "care partner",
+        "caregiver",
+        "caregiving",
+        "carer",
+        "family support",
+        "respite",
+        "support group",
+        "home care",
+        "palliative care",
+        "helpline"
+      ]
     },
     {
       "id": "advocacy",
       "heading": "Awareness and advocacy",
       "description": "Parkinson's awareness, access to specialist services, public policy, community action and research support.",
-      "terms": ["awareness", "advocacy", "community", "foundation", "charity", "policy", "patient organization", "education", "research funding", "World Parkinson's Day"]
+      "terms": [
+        "awareness",
+        "advocacy",
+        "community",
+        "foundation",
+        "charity",
+        "policy",
+        "patient organization",
+        "education",
+        "research funding",
+        "World Parkinson's Day"
+      ]
     }
   ],
-  "defaultTopics": ["clinicalTrials", "treatments", "research", "genetics", "livingWithAls", "caregiving", "advocacy"],
-  "sourceIds": ["medlineplus-parkinsons", "nih-research-matters", "nih-news-releases"],
+  "defaultTopics": [
+    "clinicalTrials",
+    "treatments",
+    "research",
+    "genetics",
+    "livingWithAls",
+    "caregiving",
+    "advocacy"
+  ],
+  "sourceIds": [
+    "medlineplus-parkinsons",
+    "nih-research-matters",
+    "nih-news-releases"
+  ],
   "externalSources": [
     {
       "id": "fda-medwatch-parkinsons",
@@ -145,6 +256,27 @@
         "notes": "Verified live broad Neurology RSS endpoint. Disabled by default and locally filtered for explicit Parkinson's relevance; no description, image or article body is stored or displayed.",
         "termsExcerpt": "MedicineNet permits RSS syndication with proper attribution and backlinks provided the entire article is not posted."
       }
+    },
+    {
+      "id": "parkinson-canada-news",
+      "name": "Parkinson Canada · News",
+      "url": "https://www.parkinson.ca/feed/",
+      "category": "community",
+      "kind": "headlineOnly",
+      "enabledByDefault": false,
+      "rightsStatus": "unverified",
+      "sourceDetails": {
+        "publisher": "Parkinson Canada",
+        "classification": "Official Parkinson Canada news RSS; publisher rights apply",
+        "reviewed": "29 November 2026",
+        "fields_displayed": "Exact headline, publication date, publisher attribution and outbound link only",
+        "permission": "No feed-specific reuse grant located; use only conservative feed-reader metadata and original links.",
+        "commercial_use": "Not verified; disabled by default.",
+        "attribution": "Credit Parkinson Canada and link to the original item.",
+        "termsUrl": "https://www.parkinson.ca/",
+        "rights_or_corrections_contact": "https://www.parkinson.ca/about-us/contact-us/",
+        "notes": "Exact RSS endpoint returned parseable RSS during review. Disabled by default; no summary, image or article body is reproduced."
+      }
     }
   ],
   "donationLinks": [
@@ -162,6 +294,11 @@
       "name": "The Michael J. Fox Foundation",
       "detail": "Funds research intended to accelerate improved treatments and a cure for Parkinson's disease.",
       "url": "https://give.michaeljfox.org/give/421686"
+    },
+    {
+      "name": "Parkinson Canada",
+      "detail": "Supports Parkinson education, services, advocacy and research in Canada.",
+      "url": "https://www.parkinson.ca/get-involved/personal-giving/"
     }
   ]
 }

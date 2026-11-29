@@ -4,163 +4,171 @@
   "packages": [
     {
       "id": "als",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.5",
+      "releaseVersion": "2026.11.5",
       "minimumAppVersion": "1.0.0",
       "file": "als.signal",
-      "sha256": "39e032269b407769132a8c87043ad2c45e83d80ca4cb8de6d7f84f765e704c86"
+      "sha256": "0cd93ff2eb986b9620c98ae2acb9a0826790bed98b8111c902cabfdea814f09a"
     },
     {
       "id": "alzheimers",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "alzheimers.signal",
-      "sha256": "ddd74d601ba2c314e9f71dc5d6362fa6def39180e7fe78cb9fc2f6e89c1a6b6d"
+      "sha256": "05db9b6ef03cbb6505a813c4ed7ff2c63be1ef60f48c4d4710f61dbe8a6972a2"
     },
     {
       "id": "ataxia-telangiectasia",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "ataxia-telangiectasia.signal",
-      "sha256": "4004a4c537e6c2efb6745ccaa94adcad2503a323f694ae2a6569a2e2241c6c1a"
+      "sha256": "12c28224286cded44abe9b2e7a461c9361ec79e1770c90c080570e16c0347a4f"
     },
     {
       "id": "breast-cancer",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "breast-cancer.signal",
-      "sha256": "4665c80bb77c7c45f14a984d89685f2c146038de5bd7687eb76c95045fd7abe6"
+      "sha256": "25f4827bd7312906fc633a4a21f5f8f3fdb3eadc50b3281ff367764c7932ca8c"
     },
     {
       "id": "crohns-disease",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "crohns-disease.signal",
-      "sha256": "971aba182fb048128528a5cdc15c13d6a078660e0172a14171273844c5c080c6"
+      "sha256": "067b7aba884838706f2ac7666ae82b7d3e895d8acf7687555e4147de67dd822e"
     },
     {
       "id": "cystic-fibrosis",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.3",
+      "releaseVersion": "2026.11.2",
       "minimumAppVersion": "1.0.0",
       "file": "cystic-fibrosis.signal",
-      "sha256": "df0b4f5814e9193122240469f993364b111514d7514d5051873bdc5f27aa7960"
+      "sha256": "b69ada3a99d6f364f3d257dc30a5102363b56a4a9926d38c257de87dfeead48c"
     },
     {
       "id": "diabetes",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.2",
+      "releaseVersion": "2026.11.0",
       "minimumAppVersion": "1.0.0",
       "file": "diabetes.signal",
-      "sha256": "24c6766b3563f3b076bb6ebeecae8da4db6a01ba68ac317233f77dc2c084bed0"
+      "sha256": "e12161f52dd51647e00bf4831c82d6f866395917b4ae0bc69d4208609d2a6eca"
     },
     {
       "id": "emphysema",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.1.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "emphysema.signal",
-      "sha256": "244d15b644e3c6e74e9b978ebef336568c317cc83873b16230e80e93831af3c9"
+      "sha256": "c0584cc4ea813db2a79d5e68d6c8af1ac73ce0e0ec437e062cb9549cca510a22"
     },
     {
       "id": "epilepsy",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.2",
+      "releaseVersion": "2026.11.2",
       "minimumAppVersion": "1.0.0",
       "file": "epilepsy.signal",
-      "sha256": "c520be243c700eb5a88014f106d6155792922c2a78121bdfa7c965d1bf48d058"
+      "sha256": "bfdb21ee8e054332489325271bdec45d933d48fa516b9fda3e40670492e3ffac"
     },
     {
       "id": "follicular-lymphoma",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "follicular-lymphoma.signal",
-      "sha256": "8c35db801e8c1eca4313c4398d0da1aa9b7201aaad939c3b1dbe274868fbe4b3"
+      "sha256": "c29fa5abcd0e98ab2f23d9c5f4f971aee29861f04732cc10c788fe8a0ec3e237"
     },
     {
       "id": "hiv-aids",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "hiv-aids.signal",
-      "sha256": "806afa3c7abc03c155ecc24dd2c9ef89218baebdf169c699317836f30b4311c1"
+      "sha256": "d7b4f2978225ce2c4ca750d1b5b827e4a592af7528ed9fef8e9f0e8360fe94a6"
     },
     {
       "id": "huntingtons-disease",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "huntingtons-disease.signal",
-      "sha256": "570ab64353022cb8b5d3bbc63b550b3a144ba00047c8a204caddd35499dfb618"
+      "sha256": "ecd011f53b1ae0e8ad96f7ee464be49bcb5e9fc8ae9a515a56608284d8582ff1"
     },
     {
       "id": "lupus",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "lupus.signal",
-      "sha256": "245a547c081ce4943be1a035406dedb44125405b604c10b37b4aad5253f0482a"
+      "sha256": "2dee8c77cd59cc7af9f660c9348bbe0807dd575929eff4feb0d2d98826ca16f1"
+    },
+    {
+      "id": "macular-degeneration",
+      "version": "1.0.1",
+      "releaseVersion": "2026.11.0",
+      "minimumAppVersion": "1.0.0",
+      "file": "macular-degeneration.signal",
+      "sha256": "dcd56c46967af02fb19de6064868fa66640bdce47712b797f2ddbc019f25e261"
     },
     {
       "id": "marfan",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "marfan.signal",
-      "sha256": "e41bc5e3bfc7febfc70a3c8ddde56c058993e43014e55e86d4784e1b17aeb0fc"
+      "sha256": "267b9149f1cf838b853731f459cb486c9f27f54553aefa058d545bef943a591f"
     },
     {
       "id": "mesothelioma",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.2",
+      "releaseVersion": "2026.11.0",
       "minimumAppVersion": "1.0.0",
       "file": "mesothelioma.signal",
-      "sha256": "c3c1b49a28692e1ca41a6abc3754dccd155882d2c622dbea31a1063ab07c7d74"
+      "sha256": "3a25ee2499fe3ca53a10c54adc5205cb1b025609c07e020dfe933c9956a92315"
     },
     {
       "id": "ms",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "ms.signal",
-      "sha256": "95e5062dfca91afebb1afdc3581f3a4b70079663de45839b1beeeddf220260ed"
+      "sha256": "c2cc5435f1f06cc94514b780b46b33c0515424e0661c4d1edceca57ec045dbcf"
     },
     {
       "id": "mssa",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "mssa.signal",
-      "sha256": "ead53e8baaa532628d17322f4a0331243c916b717faa50e15d5a94f3abfe3d54"
+      "sha256": "1ab93581b93c3f5823482d79c11ac92d25c34983bd832bf6f70f590cc0f6f2c2"
     },
     {
       "id": "muscular-dystrophy",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "muscular-dystrophy.signal",
-      "sha256": "f069e87190dc965a55440a03b1b69a6f136edbaa67a7e898172ff734d0b5fb23"
+      "sha256": "97917c263661a970a6e2e9df8a3e0f7c954902ada4e2aa83896b2c4ff47730d7"
     },
     {
       "id": "parkinsons",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.2",
+      "releaseVersion": "2026.11.2",
       "minimumAppVersion": "1.0.0",
       "file": "parkinsons.signal",
-      "sha256": "104ff8dc0eb1a1367423764f48604dfc3cc4812cbf5e03d4855b9f864eb72c14"
+      "sha256": "cc09cf570b09d7bed58d59ccc9ceb26babf9dde5c28f74b1dbca10440c77dde0"
     },
     {
       "id": "thoracic-aortic-aneurysm",
-      "version": "1.0.0",
-      "releaseVersion": "2026.10.0",
+      "version": "1.0.1",
+      "releaseVersion": "2026.10.2",
       "minimumAppVersion": "1.0.0",
       "file": "thoracic-aortic-aneurysm.signal",
-      "sha256": "5546778206a1b382a26b533f37bf3b95ddd5e9c1c4b7a3a5d6388f7e7b93805c"
+      "sha256": "d6379ba5065bd9d4e05ef8810d6545d656a6c4cf7cbf21cd90a654d032cf45dd"
     }
   ]
 }

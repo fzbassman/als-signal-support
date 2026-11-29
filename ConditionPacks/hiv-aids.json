@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "hiv-aids",
   "displayName": "HIV/AIDS",
@@ -13,24 +13,202 @@
     "outlook": "With effective, sustained treatment, most people with HIV can live a long and healthy life and do not develop AIDS. A person who maintains an undetectable viral load does not transmit HIV through sex; outcomes are poorer when diagnosis or effective treatment is delayed.",
     "reviewed": "2026-08-01",
     "sources": [
-      {"name": "NHS: HIV and AIDS", "url": "https://www.nhs.uk/conditions/hiv-and-aids/"},
-      {"name": "CDC: About HIV", "url": "https://www.cdc.gov/hiv/about/index.html"}
+      {
+        "name": "NHS: HIV and AIDS",
+        "url": "https://www.nhs.uk/conditions/hiv-and-aids/"
+      },
+      {
+        "name": "CDC: About HIV",
+        "url": "https://www.cdc.gov/hiv/about/index.html"
+      }
     ]
   },
-  "trialTerms": ["HIV", "HIV infection", "human immunodeficiency virus", "AIDS", "acquired immunodeficiency syndrome", "advanced HIV"],
-  "publicationTerms": ["HIV", "HIV infection", "human immunodeficiency virus", "AIDS", "acquired immunodeficiency syndrome", "advanced HIV", "antiretroviral therapy", "HIV prevention"],
-  "relevanceTerms": ["HIV/AIDS", "HIV", "HIV infection", "human immunodeficiency virus", "AIDS", "acquired immunodeficiency syndrome", "advanced HIV", "antiretroviral therapy", "antiretroviral treatment", "ART", "viral load", "viral suppression", "undetectable", "U=U", "PrEP", "pre-exposure prophylaxis", "PEP", "post-exposure prophylaxis", "HIV testing", "HIV prevention", "HIV cure", "HIV vaccine", "opportunistic infection", "CD4", "vertical transmission", "mother-to-child transmission", "HIV stigma"],
-  "topics": [
-    {"id": "clinicalTrials", "heading": "Clinical trials", "description": "Registered HIV studies, including recruitment, study progress and reported results. A listing does not indicate eligibility or that a study is recommended.", "terms": ["clinical trial", "clinical study", "phase 1", "phase 2", "phase 3", "participant", "enrollment", "recruiting", "investigational"]},
-    {"id": "treatments", "heading": "Treatment and prevention", "description": "Antiretroviral treatment, viral suppression and prevention approaches such as PrEP and PEP, along with related care developments.", "terms": ["treatment", "therapy", "antiretroviral", "ART", "viral suppression", "viral load", "PrEP", "pre-exposure prophylaxis", "PEP", "post-exposure prophylaxis", "long-acting injectable"]},
-    {"id": "research", "heading": "HIV/AIDS research", "description": "Research into HIV reservoirs, vaccines, cure strategies, immune responses, prevention and long-term health.", "terms": ["research", "study", "scientist", "HIV cure", "HIV vaccine", "reservoir", "remission", "prevention", "innovation"]},
-    {"id": "genetics", "heading": "Virology, immunity and genetics", "description": "HIV virology, immune responses, drug resistance and host or viral genetics that influence infection and treatment research.", "terms": ["virus", "viral", "immune", "immunity", "antibody", "broadly neutralizing antibody", "genetic", "genome", "mutation", "resistance", "CD4"]},
-    {"id": "livingWithAls", "heading": "Living with HIV", "description": "Daily life with HIV, including adherence, wellbeing, stigma, relationships, ageing and access to ongoing care.", "terms": ["living with HIV", "quality of life", "mental health", "wellbeing", "self-management", "adherence", "peer support", "workplace", "aging with HIV", "ageing with HIV"]},
-    {"id": "caregiving", "heading": "Caregiving and support", "description": "Peer, family and community support, care coordination and services for people living with HIV.", "terms": ["caregiver", "caregiving", "carer", "caring", "family support", "care partner", "peer support", "community support"]},
-    {"id": "advocacy", "heading": "Advocacy and access", "description": "Testing and treatment access, U=U awareness, stigma reduction, human rights, policy and community advocacy.", "terms": ["advocacy", "awareness", "public health", "testing", "access", "affordability", "policy", "foundation", "funding", "stigma", "discrimination", "U=U"]}
+  "trialTerms": [
+    "HIV",
+    "HIV infection",
+    "human immunodeficiency virus",
+    "AIDS",
+    "acquired immunodeficiency syndrome",
+    "advanced HIV"
   ],
-  "defaultTopics": ["clinicalTrials", "treatments", "research", "genetics", "livingWithAls", "caregiving", "advocacy"],
-  "sourceIds": ["rnz-world", "medlineplus-hiv-aids", "nih-research-matters", "nih-news-releases", "johns-hopkins-hub", "yahoo-health", "lifearc"],
+  "publicationTerms": [
+    "HIV",
+    "HIV infection",
+    "human immunodeficiency virus",
+    "AIDS",
+    "acquired immunodeficiency syndrome",
+    "advanced HIV",
+    "antiretroviral therapy",
+    "HIV prevention"
+  ],
+  "relevanceTerms": [
+    "HIV/AIDS",
+    "HIV",
+    "HIV infection",
+    "human immunodeficiency virus",
+    "AIDS",
+    "acquired immunodeficiency syndrome",
+    "advanced HIV",
+    "antiretroviral therapy",
+    "antiretroviral treatment",
+    "ART",
+    "viral load",
+    "viral suppression",
+    "undetectable",
+    "U=U",
+    "PrEP",
+    "pre-exposure prophylaxis",
+    "PEP",
+    "post-exposure prophylaxis",
+    "HIV testing",
+    "HIV prevention",
+    "HIV cure",
+    "HIV vaccine",
+    "opportunistic infection",
+    "CD4",
+    "vertical transmission",
+    "mother-to-child transmission",
+    "HIV stigma"
+  ],
+  "topics": [
+    {
+      "id": "clinicalTrials",
+      "heading": "Clinical trials",
+      "description": "Registered HIV studies, including recruitment, study progress and reported results. A listing does not indicate eligibility or that a study is recommended.",
+      "terms": [
+        "clinical trial",
+        "clinical study",
+        "phase 1",
+        "phase 2",
+        "phase 3",
+        "participant",
+        "enrollment",
+        "recruiting",
+        "investigational"
+      ]
+    },
+    {
+      "id": "treatments",
+      "heading": "Treatment and prevention",
+      "description": "Antiretroviral treatment, viral suppression and prevention approaches such as PrEP and PEP, along with related care developments.",
+      "terms": [
+        "treatment",
+        "therapy",
+        "antiretroviral",
+        "ART",
+        "viral suppression",
+        "viral load",
+        "PrEP",
+        "pre-exposure prophylaxis",
+        "PEP",
+        "post-exposure prophylaxis",
+        "long-acting injectable"
+      ]
+    },
+    {
+      "id": "research",
+      "heading": "HIV/AIDS research",
+      "description": "Research into HIV reservoirs, vaccines, cure strategies, immune responses, prevention and long-term health.",
+      "terms": [
+        "research",
+        "study",
+        "scientist",
+        "HIV cure",
+        "HIV vaccine",
+        "reservoir",
+        "remission",
+        "prevention",
+        "innovation"
+      ]
+    },
+    {
+      "id": "genetics",
+      "heading": "Virology, immunity and genetics",
+      "description": "HIV virology, immune responses, drug resistance and host or viral genetics that influence infection and treatment research.",
+      "terms": [
+        "virus",
+        "viral",
+        "immune",
+        "immunity",
+        "antibody",
+        "broadly neutralizing antibody",
+        "genetic",
+        "genome",
+        "mutation",
+        "resistance",
+        "CD4"
+      ]
+    },
+    {
+      "id": "livingWithAls",
+      "heading": "Living with HIV",
+      "description": "Daily life with HIV, including adherence, wellbeing, stigma, relationships, ageing and access to ongoing care.",
+      "terms": [
+        "living with HIV",
+        "quality of life",
+        "mental health",
+        "wellbeing",
+        "self-management",
+        "adherence",
+        "peer support",
+        "workplace",
+        "aging with HIV",
+        "ageing with HIV"
+      ]
+    },
+    {
+      "id": "caregiving",
+      "heading": "Caregiving and support",
+      "description": "Peer, family and community support, care coordination and services for people living with HIV.",
+      "terms": [
+        "caregiver",
+        "caregiving",
+        "carer",
+        "caring",
+        "family support",
+        "care partner",
+        "peer support",
+        "community support"
+      ]
+    },
+    {
+      "id": "advocacy",
+      "heading": "Advocacy and access",
+      "description": "Testing and treatment access, U=U awareness, stigma reduction, human rights, policy and community advocacy.",
+      "terms": [
+        "advocacy",
+        "awareness",
+        "public health",
+        "testing",
+        "access",
+        "affordability",
+        "policy",
+        "foundation",
+        "funding",
+        "stigma",
+        "discrimination",
+        "U=U"
+      ]
+    }
+  ],
+  "defaultTopics": [
+    "clinicalTrials",
+    "treatments",
+    "research",
+    "genetics",
+    "livingWithAls",
+    "caregiving",
+    "advocacy"
+  ],
+  "sourceIds": [
+    "rnz-world",
+    "medlineplus-hiv-aids",
+    "nih-research-matters",
+    "nih-news-releases",
+    "johns-hopkins-hub",
+    "yahoo-health",
+    "lifearc"
+  ],
   "externalSources": [
     {
       "id": "medicinenet-hiv",
@@ -78,8 +256,25 @@
     }
   ],
   "donationLinks": [
-    {"name": "Terrence Higgins Trust", "detail": "Supports people living with HIV and works on HIV prevention, testing and stigma across the UK.", "url": "https://terrencehigginstrust.donorsupport.co/page/FUNBQYWRCYY"},
-    {"name": "National AIDS Trust", "detail": "Supports UK policy, rights and advocacy work for people affected by HIV.", "url": "https://donate.nat.org.uk/?cid=1&lang=en_EN"},
-    {"name": "amfAR", "detail": "Funds HIV research and advocacy in the United States and internationally.", "url": "https://www.amfar.org/ways-to-support/"}
+    {
+      "name": "Terrence Higgins Trust",
+      "detail": "Supports people living with HIV and works on HIV prevention, testing and stigma across the UK.",
+      "url": "https://terrencehigginstrust.donorsupport.co/page/FUNBQYWRCYY"
+    },
+    {
+      "name": "National AIDS Trust",
+      "detail": "Supports UK policy, rights and advocacy work for people affected by HIV.",
+      "url": "https://donate.nat.org.uk/?cid=1&lang=en_EN"
+    },
+    {
+      "name": "amfAR",
+      "detail": "Funds HIV research and advocacy in the United States and internationally.",
+      "url": "https://www.amfar.org/ways-to-support/"
+    },
+    {
+      "name": "AIDS Healthcare Foundation",
+      "detail": "Provides HIV testing, treatment, prevention and advocacy services internationally.",
+      "url": "https://www.aidshealth.org/donate/credit-cards/"
+    }
   ]
 }

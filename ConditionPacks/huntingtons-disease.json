@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "huntingtons-disease",
   "displayName": "Huntington's Disease",
@@ -203,6 +203,16 @@
       "name": "Huntington Society of Canada",
       "detail": "Supports HD education, advocacy, research and family services in Canada.",
       "url": "https://www.huntingtonsociety.ca/donate/"
+    },
+    {
+      "name": "Huntington's Disease Foundation",
+      "detail": "Supports Huntington disease research and people affected by the condition.",
+      "url": "https://hdfoundation.org/donate/"
+    },
+    {
+      "name": "Scottish Huntington's Association",
+      "detail": "Supports specialist services and families affected by Huntington disease in Scotland.",
+      "url": "https://hdscotland.org/get-involved/ways-to-donate/"
     }
   ]
 }

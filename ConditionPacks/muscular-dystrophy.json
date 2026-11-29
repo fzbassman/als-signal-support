@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "muscular-dystrophy",
   "displayName": "Muscular Dystrophy",
@@ -13,7 +13,10 @@
     "outlook": "The outlook ranges widely between types and individuals. Some forms progress slowly with a near-normal lifespan, while others cause early loss of mobility or serious heart and breathing complications and can shorten life. Genetic diagnosis helps guide monitoring and counselling.",
     "reviewed": "2026-08-01",
     "sources": [
-      {"name": "NHS: Muscular dystrophy", "url": "https://www.nhs.uk/conditions/muscular-dystrophy/"}
+      {
+        "name": "NHS: Muscular dystrophy",
+        "url": "https://www.nhs.uk/conditions/muscular-dystrophy/"
+      }
     ]
   },
   "trialTerms": [
@@ -189,13 +192,13 @@
   "donationLinks": [
     {
       "name": "Muscular Dystrophy Association donation",
-      "detail": "Direct HTTPS giving page supporting an organization focused on muscular dystrophy and related neuromuscular diseases.",
-      "url": "https://giving.mda.org/-/XDMGBWMK"
-    },
-    {
-      "name": "Muscular Dystrophy Association donation",
       "detail": "Direct HTTPS donation route found on the inspected Quest page.",
       "url": "https://mda.org/donate"
+    },
+    {
+      "name": "Muscular Dystrophy UK",
+      "detail": "Supports people affected by muscle-wasting conditions through information, advocacy, research and services.",
+      "url": "https://www.musculardystrophyuk.org/get-involved/donate/how-to-donate/"
     }
   ]
 }

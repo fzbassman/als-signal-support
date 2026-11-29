@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.6",
+  "releaseVersion": "2026.11.5",
   "minimumAppVersion": "1.0.0",
   "id": "als",
   "displayName": "ALS",
@@ -13,7 +13,26 @@
     "outlook": "ALS is usually life-shortening and progresses over months or years, but its course differs substantially between people. The care team can provide information relevant to an individual situation.",
     "reviewed": "2026-08-01",
     "sources": [
-      {"name": "NHS: Motor neurone disease", "url": "https://www.nhs.uk/conditions/motor-neurone-disease/"}
+      {
+        "name": "NHS: Motor neurone disease",
+        "url": "https://www.nhs.uk/conditions/motor-neurone-disease/"
+      },
+      {
+        "name": "Research Motor Neurone: Current research",
+        "url": "https://rmn.ie/current-research/"
+      },
+      {
+        "name": "Research Motor Neurone: ALS/MND research resources and register",
+        "url": "https://rmn.ie/research-resources/"
+      },
+      {
+        "name": "Research Motor Neurone: Clinical trials",
+        "url": "https://rmn.ie/clinical-trials-2/"
+      },
+      {
+        "name": "Research Motor Neurone: Useful links and information-safety guidance",
+        "url": "https://rmn.ie/useful-links/"
+      }
     ]
   },
   "trialTerms": [
@@ -58,13 +77,31 @@
       "id": "clinicalTrials",
       "heading": "Clinical trials",
       "description": "Registered ALS and motor neurone disease studies, including recruitment, study progress and reported results. A listing does not indicate eligibility or that a study is recommended.",
-      "terms": ["clinical trial", "clinicaltrials", "phase 1", "phase 2", "phase 3", "participant", "enrollment", "recruiting"]
+      "terms": [
+        "clinical trial",
+        "clinicaltrials",
+        "phase 1",
+        "phase 2",
+        "phase 3",
+        "participant",
+        "enrollment",
+        "recruiting"
+      ]
     },
     {
       "id": "treatments",
       "heading": "Treatments",
       "description": "Medicines and multidisciplinary ALS care, including symptom management, respiratory and nutritional support, rehabilitation and assistive care.",
-      "terms": ["treatment", "therapy", "therapeutic", "drug", "medicine", "riluzole", "edaravone", "tofersen"],
+      "terms": [
+        "treatment",
+        "therapy",
+        "therapeutic",
+        "drug",
+        "medicine",
+        "riluzole",
+        "edaravone",
+        "tofersen"
+      ],
       "termDefinitions": {
         "riluzole": "A medicine used for ALS that reduces glutamate activity and can modestly slow disease progression for some people.",
         "edaravone": "A medicine used for ALS that acts as an antioxidant and may slow functional decline for some people.",
@@ -75,7 +112,15 @@
       "id": "research",
       "heading": "Research",
       "description": "Research into motor-neuron biology, disease progression, biomarkers and new approaches to ALS care and treatment.",
-      "terms": ["research", "study", "scientist", "discovery", "biomarker", "neuron", "laboratory"],
+      "terms": [
+        "research",
+        "study",
+        "scientist",
+        "discovery",
+        "biomarker",
+        "neuron",
+        "laboratory"
+      ],
       "termDefinitions": {
         "neuron": "A nerve cell that receives and transmits information. ALS principally damages motor neurons that control voluntary muscles.",
         "laboratory": "A controlled setting where scientists examine biological samples, cells, models or data before findings may be studied clinically."
@@ -85,7 +130,16 @@
       "id": "genetics",
       "heading": "Genetics",
       "description": "Inherited and genetic contributors to ALS, including genes such as C9orf72 and SOD1 and research into gene-targeted approaches.",
-      "terms": ["genetic", "gene", "mutation", "c9orf72", "sod1", "fus ", "tardbp", "hereditary"],
+      "terms": [
+        "genetic",
+        "gene",
+        "mutation",
+        "c9orf72",
+        "sod1",
+        "fus ",
+        "tardbp",
+        "hereditary"
+      ],
       "termDefinitions": {
         "c9orf72": "A gene in which an expanded repeated DNA sequence is a common genetic cause of familial ALS and frontotemporal dementia.",
         "sod1": "A gene that makes the superoxide dismutase 1 enzyme. Certain harmful SOD1 variants can cause inherited ALS.",
@@ -97,19 +151,62 @@
       "id": "livingWithAls",
       "heading": "Living with ALS",
       "description": "Daily life with ALS, including mobility, communication, nutrition, breathing support, accessibility and quality of life.",
-      "terms": ["living with", "quality of life", "assistive", "assistive technology", "accessibility", "voice preservation", "voice banking", "message banking", "synthetic voice", "communication device", "speech generating device", "eye gaze", "wheelchair", "mobility equipment", "adventure", "pals", "mobility", "communication", "nutrition", "respiratory", "resources"]
+      "terms": [
+        "living with",
+        "quality of life",
+        "assistive",
+        "assistive technology",
+        "accessibility",
+        "voice preservation",
+        "voice banking",
+        "message banking",
+        "synthetic voice",
+        "communication device",
+        "speech generating device",
+        "eye gaze",
+        "wheelchair",
+        "mobility equipment",
+        "adventure",
+        "pals",
+        "mobility",
+        "communication",
+        "nutrition",
+        "respiratory",
+        "resources"
+      ]
     },
     {
       "id": "caregiving",
       "heading": "Caregiving",
       "description": "Practical and emotional information for family, professional and community caregivers, including coordinated, palliative and respite care.",
-      "terms": ["caregiver", "caregiving", "carer", "care partner", "care services", "support services", "family support", "family care", "palliative", "hospice"]
+      "terms": [
+        "caregiver",
+        "caregiving",
+        "carer",
+        "care partner",
+        "care services",
+        "support services",
+        "family support",
+        "family care",
+        "palliative",
+        "hospice"
+      ]
     },
     {
       "id": "advocacy",
       "heading": "Advocacy",
       "description": "ALS awareness, access, public policy, community action and fundraising for care and research.",
-      "terms": ["advocacy", "advocate", "awareness", "fundraising", "partnership", "community", "policy", "campaign", "legislation"]
+      "terms": [
+        "advocacy",
+        "advocate",
+        "awareness",
+        "fundraising",
+        "partnership",
+        "community",
+        "policy",
+        "campaign",
+        "legislation"
+      ]
     }
   ],
   "defaultTopics": [
@@ -142,6 +239,69 @@
         "rights_or_corrections_contact": "https://www.medicinenet.com/about_us/info.htm",
         "notes": "Verified live broad Neurology RSS endpoint. Disabled by default and locally filtered for explicit ALS/MND relevance; no description, image or article body is stored or displayed.",
         "termsExcerpt": "MedicineNet permits RSS syndication with proper attribution and backlinks provided the entire article is not posted."
+      }
+    },
+    {
+      "id": "mnd-foundation-news",
+      "name": "MND Foundation · News",
+      "url": "https://www.mndfoundation.org.uk/feed/",
+      "category": "community",
+      "kind": "headlineOnly",
+      "enabledByDefault": false,
+      "rightsStatus": "unverified",
+      "sourceDetails": {
+        "publisher": "MND Foundation",
+        "classification": "Official motor neurone disease charity RSS; no terms or feed-specific licence located",
+        "reviewed": "29 November 2026",
+        "fields_displayed": "Exact headline, publication date, publisher attribution and outbound link only",
+        "permission": "No feed-specific reuse permission or terms grant located; use only conservative metadata and original links.",
+        "commercial_use": "Not verified; disabled by default.",
+        "attribution": "Credit MND Foundation and link to the original item.",
+        "termsUrl": "",
+        "rights_or_corrections_contact": "https://www.mndfoundation.org.uk/contact",
+        "notes": "Exact endpoint returned valid RSS with zero items on 29 November 2026. Disabled by default; recheck for future updates. No content reuse permission was identified."
+      }
+    },
+    {
+      "id": "research-motor-neurone-news",
+      "name": "Research Motor Neurone · News",
+      "url": "https://rmn.ie/feed/",
+      "category": "community",
+      "kind": "headlineOnly",
+      "enabledByDefault": false,
+      "rightsStatus": "unverified; metadata/link-only pending rights confirmation",
+      "sourceDetails": {
+        "publisher": "Research Motor Neurone (RMN)",
+        "classification": "Official ALS/MND research charity WordPress RSS 2.0 feed; feed includes full encoded content",
+        "reviewed": "29 November 2026",
+        "fields_displayed": "Exact headline, publication date, publisher attribution and outbound link only",
+        "permission": "The exact RSS feed is publicly accessible, but no RSS-specific licence or terms permitting reuse were located. Availability is not a reuse grant.",
+        "commercial_use": "Not verified; disabled by default.",
+        "attribution": "Credit Research Motor Neurone and link to the original item.",
+        "termsUrl": "",
+        "rights_or_corrections_contact": "https://rmn.ie/www-rmn-ie/",
+        "notes": "Direct GET returned HTTP 200 application/rss+xml and parsed as RSS 2.0. Feed lastBuildDate was 30 July 2024 and reviewed items were historical; freshness may be limited. Feed entries include content:encoded article bodies and images, which Health Signal must not display or reproduce. Restrict to headline/date/attribution/original link, disabled by default and agreement-gated."
+      }
+    },
+    {
+      "id": "brain-charity-news",
+      "name": "The Brain Charity · News",
+      "url": "https://www.thebraincharity.org.uk/news/feed",
+      "category": "community",
+      "kind": "headlineOnly",
+      "enabledByDefault": false,
+      "rightsStatus": "unverified; conservative metadata/link-only use",
+      "sourceDetails": {
+        "publisher": "The Brain Charity",
+        "classification": "Official broad neurological charity news RSS; filtered for ALS/MND relevance",
+        "reviewed": "29 November 2026",
+        "fields_displayed": "Exact headline, publication date, publisher attribution and outbound link only",
+        "permission": "The feed is publicly reachable, but no RSS-specific reuse permission was located. The site asserts copyright and all rights reserved; feed availability is not a reuse grant.",
+        "commercial_use": "Not verified; disabled by default.",
+        "attribution": "Credit The Brain Charity and link to the original item.",
+        "termsUrl": "https://www.thebraincharity.org.uk/terms-conditions/",
+        "rights_or_corrections_contact": "https://www.thebraincharity.org.uk/contact-us/",
+        "notes": "Exact endpoint returned HTTP 200 application/rss+xml and valid RSS 2.0 with 12 items; latest item was dated 11 November 2026. Reviewed titles were broad neurological charity/neurodiversity news, with no ALS/MND-specific item in the current sample. Locally relevance-filter for ALS/MND; disabled by default. No article body or image is reproduced."
       }
     }
   ],
@@ -185,6 +345,16 @@
       "name": "Team Gleason",
       "detail": "Support technology, equipment, care services and resources for people living with ALS.",
       "url": "https://teamgleason.org/donate/"
+    },
+    {
+      "name": "Research Motor Neurone",
+      "detail": "Supports motor neurone disease research by Trinity College Dublin’s MND research group in Ireland.",
+      "url": "https://rmn.ie/how-to-donate/"
+    },
+    {
+      "name": "Project MinE",
+      "detail": "Supports international ALS genetics research; RMN identifies Project MinE as one of its research collaborations.",
+      "url": "https://projectmine.com/donate/"
     }
   ],
   "sourceIds": [
@@ -195,7 +365,6 @@
     "yahoo-health",
     "london-standard",
     "sciencedaily-als",
-    "brain-charity-news",
     "mnd-scotland-news",
     "mnd-association-news",
     "als-canada",

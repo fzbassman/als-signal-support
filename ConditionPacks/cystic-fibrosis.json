@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.4",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "cystic-fibrosis",
   "displayName": "Cystic Fibrosis",
@@ -195,7 +195,29 @@
     "nih-research-matters",
     "nih-news-releases"
   ],
-  "externalSources": [],
+  "externalSources": [
+    {
+      "id": "cystic-fibrosis-australia-news",
+      "name": "Cystic Fibrosis Australia · News",
+      "url": "https://www.cysticfibrosis.org.au/feed/",
+      "category": "community",
+      "kind": "headlineOnly",
+      "enabledByDefault": false,
+      "rightsStatus": "unverified",
+      "sourceDetails": {
+        "publisher": "Cystic Fibrosis Australia",
+        "classification": "Official national cystic fibrosis organization RSS; no feed-specific licence located",
+        "reviewed": "29 November 2026",
+        "fields_displayed": "Exact headline, publication date, publisher attribution and outbound link only",
+        "permission": "No feed-specific reuse permission or terms grant located; use only conservative metadata and original links.",
+        "commercial_use": "Not verified; disabled by default.",
+        "attribution": "Credit Cystic Fibrosis Australia and link to the original item.",
+        "termsUrl": "https://www.cysticfibrosis.org.au/privacy-policy/",
+        "rights_or_corrections_contact": "https://www.cysticfibrosis.org.au/contact-us/",
+        "notes": "Exact endpoint returned valid RSS with zero items on 29 November 2026. Disabled by default; recheck for future updates. The linked privacy policy is not a content licence."
+      }
+    }
+  ],
   "donationLinks": [
     {
       "name": "Cystic Fibrosis Foundation",
@@ -211,6 +233,11 @@
       "name": "Cystic Fibrosis Canada",
       "detail": "Supports CF research, advocacy and community services in Canada.",
       "url": "https://www.cysticfibrosis.ca/donate"
+    },
+    {
+      "name": "Cystic Fibrosis Australia",
+      "detail": "Supports Australian CF research, information, advocacy and community programmes.",
+      "url": "https://www.cysticfibrosis.org.au/donate/"
     }
   ]
 }

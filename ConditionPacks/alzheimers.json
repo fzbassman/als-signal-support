@@ -1,10 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
-  "minimumAppVersion": "1.0.0",
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.1",
   "minimumAppVersion": "1.0.0",
   "id": "alzheimers",
   "displayName": "Alzheimer's",
@@ -16,7 +13,10 @@
     "outlook": "Alzheimer's usually worsens over years, but the rate and pattern vary. Later stages can involve loss of communication and complete dependence on others. Early diagnosis can support treatment decisions, planning and access to services.",
     "reviewed": "2026-08-01",
     "sources": [
-      {"name": "National Institute on Aging: Alzheimer's disease fact sheet", "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet"}
+      {
+        "name": "National Institute on Aging: Alzheimer's disease fact sheet",
+        "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet"
+      }
     ]
   },
   "trialTerms": [
@@ -440,16 +440,65 @@
     }
   ],
   "donationLinks": [
-    {"name": "Alzheimer's Research UK", "detail": "Funds dementia research seeking better prevention, diagnosis and treatments.", "url": "https://www.alzheimersresearchuk.org/how-you-can-help/donate/"},
-    {"name": "Alzheimer's Society", "detail": "Supports people affected by dementia and funds research in the UK.", "url": "https://www.alzheimers.org.uk/get-involved/donate"},
-    {"name": "Alzheimer's Association", "detail": "Supports Alzheimer's care, education, advocacy and research in the United States.", "url": "https://www.alz.org/get-involved-now/donate"},
-    {"name": "Alzheimer Scotland", "detail": "Supports people affected by dementia and funds services, advocacy and research in Scotland.", "url": "https://www.alzscot.org/campaign-for-change/donate/"},
-    {"name": "Alzheimer's Disease International", "detail": "Supports the global federation of Alzheimer and dementia associations.", "url": "https://www.alzint.org/donate/"},
-    {"name": "Dementia UK", "detail": "Funds specialist dementia nursing and support for families across the UK.", "url": "https://www.dementiauk.org/donate/"},
-    {"name": "Alzheimer's Drug Discovery Foundation", "detail": "Funds research to accelerate drugs for Alzheimer's disease and related dementias.", "url": "https://www.alzdiscovery.org/donate"},
-    {"name": "Lewy Body Society", "detail": "Supports awareness and research for people affected by Lewy body dementia.", "url": "https://www.lewybody.org/donation/"},
-    {"name": "Alzheimer's Foundation of America", "detail": "Supports families affected by Alzheimer's disease and related dementias through care, education, support and research.", "url": "https://alzfdn.org/donate/"},
-    {"name": "Alzheimer's Research & Prevention Foundation", "detail": "Funds Alzheimer's prevention research, education and outreach programs.", "url": "https://alzheimersprevention.org/donate/"},
-    {"name": "BrightFocus Foundation · Alzheimer's Disease Research", "detail": "Funds Alzheimer's disease research and public information through a US charitable foundation program.", "url": "https://donate.brightfocus.org/adr/donate-5"}
+    {
+      "name": "Alzheimer's Research UK",
+      "detail": "Funds dementia research seeking better prevention, diagnosis and treatments.",
+      "url": "https://www.alzheimersresearchuk.org/how-you-can-help/donate/"
+    },
+    {
+      "name": "Alzheimer's Society",
+      "detail": "Supports people affected by dementia and funds research in the UK.",
+      "url": "https://www.alzheimers.org.uk/get-involved/donate"
+    },
+    {
+      "name": "Alzheimer's Association",
+      "detail": "Supports Alzheimer's care, education, advocacy and research in the United States.",
+      "url": "https://www.alz.org/get-involved-now/donate"
+    },
+    {
+      "name": "Alzheimer Scotland",
+      "detail": "Supports people affected by dementia and funds services, advocacy and research in Scotland.",
+      "url": "https://www.alzscot.org/campaign-for-change/donate/"
+    },
+    {
+      "name": "Alzheimer's Disease International",
+      "detail": "Supports the global federation of Alzheimer and dementia associations.",
+      "url": "https://www.alzint.org/donate/"
+    },
+    {
+      "name": "Dementia UK",
+      "detail": "Funds specialist dementia nursing and support for families across the UK.",
+      "url": "https://www.dementiauk.org/donate/"
+    },
+    {
+      "name": "Alzheimer's Drug Discovery Foundation",
+      "detail": "Funds research to accelerate drugs for Alzheimer's disease and related dementias.",
+      "url": "https://www.alzdiscovery.org/donate"
+    },
+    {
+      "name": "Lewy Body Society",
+      "detail": "Supports awareness and research for people affected by Lewy body dementia.",
+      "url": "https://www.lewybody.org/donation/"
+    },
+    {
+      "name": "Alzheimer's Foundation of America",
+      "detail": "Supports families affected by Alzheimer's disease and related dementias through care, education, support and research.",
+      "url": "https://alzfdn.org/donate/"
+    },
+    {
+      "name": "Alzheimer's Research & Prevention Foundation",
+      "detail": "Funds Alzheimer's prevention research, education and outreach programs.",
+      "url": "https://alzheimersprevention.org/donate/"
+    },
+    {
+      "name": "BrightFocus Foundation · Alzheimer's Disease Research",
+      "detail": "Funds Alzheimer's disease research and public information through a US charitable foundation program.",
+      "url": "https://donate.brightfocus.org/adr/donate-5"
+    },
+    {
+      "name": "Fisher Center for Alzheimer's Research Foundation",
+      "detail": "Funds Alzheimer's research and produces expert-reviewed research news and caregiver information.",
+      "url": "https://www.alzinfo.org/donate/ways-to-give/"
+    }
   ]
 }

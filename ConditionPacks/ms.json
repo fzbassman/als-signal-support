@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.1",
-  "releaseVersion": "2026.10.2",
+  "packVersion": "1.0.2",
+  "releaseVersion": "2026.11.2",
   "minimumAppVersion": "1.0.0",
   "id": "ms",
   "displayName": "Multiple Sclerosis",
@@ -207,6 +207,11 @@
       "name": "Multiple Sclerosis International Federation",
       "detail": "Support global MS organisations, research and advocacy.",
       "url": "https://donate.msif.org/donate/"
+    },
+    {
+      "name": "MS Canada",
+      "detail": "Supports multiple sclerosis research, services, advocacy and community programmes in Canada.",
+      "url": "https://mscanada.ca/ways-to-give"
     }
   ],
   "externalSources": [
@@ -290,27 +295,6 @@
         "commercial_use": "Not verified; broader reuse is not assumed.",
         "attribution": "Credit Nature and link to the original article.",
         "termsUrl": "https://www.nature.com/subjects/multiple-sclerosis.rss",
-        "rights_or_corrections_contact": "Use the publisher contact page linked from the source website.",
-        "notes": "Disabled by default. No summary, image or article body is stored or displayed. The linked official publisher page is retained as terms/evidence; RSS-specific reuse permission should be confirmed before enabling."
-      }
-    },
-    {
-      "id": "ms-canada-blog",
-      "name": "MS Canada Blog",
-      "url": "https://mscanada.ca/feed/",
-      "category": "community",
-      "kind": "headlineOnly",
-      "enabledByDefault": false,
-      "rightsStatus": "unreviewed",
-      "sourceDetails": {
-        "publisher": "MS Canada Blog",
-        "classification": "Community RSS source; locally filtered where applicable",
-        "reviewed": "3 August 2026",
-        "fields_displayed": "Exact headline, publication date, source attribution and outbound link only",
-        "permission": "RSS availability does not establish blanket reuse permission; display headline, date, attribution and outbound link only pending publisher authorization.",
-        "commercial_use": "Not verified; broader reuse is not assumed.",
-        "attribution": "Credit MS Canada Blog and link to the original article.",
-        "termsUrl": "https://mscanada.ca/",
         "rights_or_corrections_contact": "Use the publisher contact page linked from the source website.",
         "notes": "Disabled by default. No summary, image or article body is stored or displayed. The linked official publisher page is retained as terms/evidence; RSS-specific reuse permission should be confirmed before enabling."
       }
