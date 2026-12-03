@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.6",
-  "releaseVersion": "2026.11.5",
+  "packVersion": "1.0.7",
+  "releaseVersion": "2026.12.1",
   "minimumAppVersion": "1.0.0",
   "id": "als",
-  "displayName": "ALS",
-  "description": "Curated terminology for amyotrophic lateral sclerosis and motor neurone disease discovery.",
+  "displayName": "ALS / MND",
+  "description": "International terminology for amyotrophic lateral sclerosis (ALS), motor neurone disease (MND), and related MND-family information.",
   "synopsis": {
-    "overview": "Amyotrophic lateral sclerosis (ALS), the most common form of motor neurone disease, is a progressive disorder that damages the nerve cells controlling voluntary muscles.",
+    "overview": "Amyotrophic lateral sclerosis (ALS), called motor neurone disease (MND) in the UK and some other countries, is the most common form of motor neurone disease. ALS affects the nerve cells controlling voluntary muscles; other MND subtypes are distinct conditions.",
     "manifestations": "It commonly causes increasing weakness, stiffness, cramps or twitching and can later affect movement, speech, swallowing and breathing. Symptoms and their rate of change vary.",
     "management": "There is no cure. Specialist multidisciplinary care may include medicines that can slow progression for some people, symptom relief, respiratory and nutritional support, physiotherapy, mobility equipment and communication aids.",
     "outlook": "ALS is usually life-shortening and progresses over months or years, but its course differs substantially between people. The care team can provide information relevant to an individual situation.",
@@ -32,25 +32,70 @@
       {
         "name": "Research Motor Neurone: Useful links and information-safety guidance",
         "url": "https://rmn.ie/useful-links/"
+      },
+      {
+        "name": "MND Association: information and support",
+        "url": "https://www.mndassociation.org/"
+      },
+      {
+        "name": "MND Scotland: information, support and research",
+        "url": "https://mndscotland.org.uk/"
+      },
+      {
+        "name": "Irish Motor Neurone Disease Association: services and support",
+        "url": "https://www.imnda.ie/help-available/help--available"
+      },
+      {
+        "name": "MND Australia: national information and advocacy",
+        "url": "https://www.mndaustralia.org.au/"
+      },
+      {
+        "name": "MND Connect Australia: information and support",
+        "url": "https://mndconnect.org.au/"
+      },
+      {
+        "name": "ALS Association: information and support",
+        "url": "https://www.als.org/"
+      },
+      {
+        "name": "ALS Canada: research, support and services",
+        "url": "https://als.ca/"
+      },
+      {
+        "name": "International ALS/MND Alliance: find a member association",
+        "url": "https://www.als-mnd.org/find-als-mnd-association/"
       }
     ]
   },
   "trialTerms": [
-    "amyotrophic lateral sclerosis",
-    "motor neuron disease",
-    "motor neurone disease"
+    "ALS",
+    "Amyotrophic lateral sclerosis",
+    "MND",
+    "Motor neurone disease",
+    "Motor neuron disease",
+    "Motor neuron diseases",
+    "Motor neurone diseases",
+    "Lou Gehrig's disease"
   ],
   "publicationTerms": [
-    "amyotrophic lateral sclerosis",
-    "motor neuron disease",
-    "motor neurone disease"
+    "ALS",
+    "Amyotrophic lateral sclerosis",
+    "MND",
+    "Motor neurone disease",
+    "Motor neuron disease",
+    "Motor neuron diseases",
+    "Motor neurone diseases",
+    "Lou Gehrig's disease"
   ],
   "relevanceTerms": [
-    "als",
-    "mnd",
-    "amyotrophic lateral sclerosis",
-    "motor neuron disease",
-    "motor neurone disease",
+    "ALS",
+    "Amyotrophic lateral sclerosis",
+    "MND",
+    "Motor neurone disease",
+    "Motor neuron disease",
+    "Motor neuron diseases",
+    "Motor neurone diseases",
+    "Lou Gehrig's disease",
     "lou gehrig",
     "sclérose latérale amyotrophique",
     "esclerosis lateral amiotrófica",
@@ -149,8 +194,8 @@
     },
     {
       "id": "livingWithAls",
-      "heading": "Living with ALS",
-      "description": "Daily life with ALS, including mobility, communication, nutrition, breathing support, accessibility and quality of life.",
+      "heading": "Living with ALS / MND",
+      "description": "Daily life, practical support and quality of life for people affected by ALS / MND.",
       "terms": [
         "living with",
         "quality of life",
@@ -355,6 +400,16 @@
       "name": "Project MinE",
       "detail": "Supports international ALS genetics research; RMN identifies Project MinE as one of its research collaborations.",
       "url": "https://projectmine.com/donate/"
+    },
+    {
+      "name": "MND Scotland",
+      "detail": "Support people affected by MND in Scotland and fund research.",
+      "url": "https://mndscotland.org.uk/donate/"
+    },
+    {
+      "name": "ALS Society of Canada",
+      "detail": "Support people and families living with ALS and Canadian ALS research.",
+      "url": "https://als.ca/donate"
     }
   ],
   "sourceIds": [
@@ -379,5 +434,84 @@
     "mnd-south-africa",
     "team-gleason",
     "lifearc"
-  ]
+  ],
+  "terminology": {
+    "canonicalName": "Amyotrophic lateral sclerosis",
+    "names": [
+      {
+        "name": "ALS",
+        "kind": "abbreviation",
+        "locale": "en-US"
+      },
+      {
+        "name": "MND",
+        "kind": "parentAbbreviation",
+        "locale": "en-GB"
+      },
+      {
+        "name": "Amyotrophic lateral sclerosis",
+        "kind": "canonical"
+      },
+      {
+        "name": "Lou Gehrig's disease",
+        "kind": "historical",
+        "locale": "en-US"
+      },
+      {
+        "name": "Motor neurone disease",
+        "kind": "parent",
+        "locale": "en-GB"
+      },
+      {
+        "name": "Motor neuron disease",
+        "kind": "parent",
+        "locale": "en-US"
+      },
+      {
+        "name": "Motor neurone diseases",
+        "kind": "parent",
+        "locale": "en-GB"
+      },
+      {
+        "name": "Motor neuron diseases",
+        "kind": "parent",
+        "locale": "en-US"
+      }
+    ],
+    "parentConditions": [
+      "MND",
+      "Motor neurone disease",
+      "Motor neuron disease",
+      "Motor neurone diseases",
+      "Motor neuron diseases"
+    ],
+    "distinctSubtypes": [
+      "Primary lateral sclerosis",
+      "Progressive muscular atrophy",
+      "Progressive bulbar palsy"
+    ],
+    "abbreviationContext": [
+      "motor neurone",
+      "motor neuron",
+      "amyotrophic lateral sclerosis",
+      "lou gehrig",
+      "clinical",
+      "trial",
+      "research",
+      "disease",
+      "patient",
+      "treatment",
+      "care",
+      "support",
+      "association",
+      "foundation",
+      "charity",
+      "awareness",
+      "mnd scotland",
+      "mnd australia",
+      "mnd association",
+      "als association",
+      "als canada"
+    ]
+  }
 }

@@ -4,15 +4,15 @@
   "packs": [
     {
       "id": "als",
-      "displayName": "ALS",
+      "displayName": "ALS / MND",
       "version": 1,
-      "packVersion": "1.0.6",
-      "signalVersion": "1.0.5",
-      "releaseVersion": "2026.11.5",
+      "packVersion": "1.0.7",
+      "signalVersion": "1.0.6",
+      "releaseVersion": "2026.12.1",
       "minimumAppVersion": "1.0.0",
       "asset": "assets/ConditionPacks/als.json",
-      "packSha256": "2475868e240820f57a1cec21377c99e038691acc22c2adbc20efc8890280524a",
-      "signalSha256": "0cd93ff2eb986b9620c98ae2acb9a0826790bed98b8111c902cabfdea814f09a"
+      "packSha256": "556816eb6bcbf4deae840cedb4c344237cc3ed2cfce1fd649192fcc0110d4c27",
+      "signalSha256": "4e2472357c553b10e728ce734d3d3fc2915688d282a85b424d9a108e045ff583"
     },
     {
       "id": "ms",

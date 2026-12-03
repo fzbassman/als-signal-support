@@ -4,11 +4,11 @@
   "packages": [
     {
       "id": "als",
-      "version": "1.0.5",
-      "releaseVersion": "2026.11.5",
+      "version": "1.0.6",
+      "releaseVersion": "2026.12.1",
       "minimumAppVersion": "1.0.0",
       "file": "als.signal",
-      "sha256": "0cd93ff2eb986b9620c98ae2acb9a0826790bed98b8111c902cabfdea814f09a"
+      "sha256": "4e2472357c553b10e728ce734d3d3fc2915688d282a85b424d9a108e045ff583"
     },
     {
       "id": "alzheimers",
