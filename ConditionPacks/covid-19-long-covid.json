@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "releaseVersion": "2026.12.1",
+  "minimumAppVersion": "1.0.0",
+  "id": "covid-19-long-covid",
+  "displayName": "COVID-19 & Long COVID",
+  "description": "International coverage of acute COVID-19 and dedicated Long COVID research, trials, support and public-health information.",
+  "synopsis": {
+    "overview": "COVID-19 is an infectious disease caused by SARS-CoV-2. Some people experience persistent or newly developing symptoms after infection, commonly called Long COVID or post-COVID-19 condition.",
+    "manifestations": "Acute COVID-19 ranges from mild illness to severe disease. Post-COVID-19 condition can affect multiple body systems; reported experiences include fatigue, breathlessness, cognitive difficulties, post-exertional symptom exacerbation and autonomic symptoms. Experiences vary.",
+    "management": "Prevention, vaccination and acute treatment guidance changes over time and depends on individual circumstances. Long COVID care may involve assessment of symptoms, support for daily activities and individualized rehabilitation. Evidence for specific treatments is developing; experimental approaches are not established therapies.",
+    "outlook": "Recovery and the duration of symptoms vary. Research continues into mechanisms, diagnosis, prevention and treatment of post-COVID-19 condition.",
+    "reviewed": "2026-12-15",
+    "sources": [
+      {
+        "name": "WHO: Post COVID-19 condition (Long COVID)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/post-covid-19-condition-%28long-covid%29"
+      },
+      {
+        "name": "NHS: Long COVID",
+        "url": "https://www.nhs.uk/conditions/long-covid/"
+      },
+      {
+        "name": "CDC: Long COVID",
+        "url": "https://www.cdc.gov/long-covid/"
+      },
+      {
+        "name": "NIH RECOVER",
+        "url": "https://recovercovid.org/"
+      },
+      {
+        "name": "Long Covid Support (UK): peer support and information",
+        "url": "https://www.longcovid.org/contact-us"
+      },
+      {
+        "name": "Long COVID Association (US): support and information",
+        "url": "https://longcovidassociation.org/"
+      },
+      {
+        "name": "Long Covid SOS: patient advocacy and support",
+        "url": "https://www.longcovidsos.org/"
+      },
+      {
+        "name": "Long COVID Alliance (US): patient-led advocacy network",
+        "url": "https://longcovidalliance.org/join-us/"
+      }
+    ]
+  },
+  "terminology": {
+    "canonicalName": "COVID-19 & Long COVID",
+    "names": [
+      {
+        "name": "COVID-19",
+        "kind": "canonical"
+      },
+      {
+        "name": "COVID",
+        "kind": "alternative"
+      },
+      {
+        "name": "coronavirus disease 2019",
+        "kind": "alternative"
+      },
+      {
+        "name": "SARS-CoV-2",
+        "kind": "alternative"
+      },
+      {
+        "name": "Long COVID",
+        "kind": "alternative"
+      },
+      {
+        "name": "long-haul COVID",
+        "kind": "alternative"
+      },
+      {
+        "name": "post-COVID condition",
+        "kind": "alternative"
+      },
+      {
+        "name": "post-COVID syndrome",
+        "kind": "alternative"
+      },
+      {
+        "name": "post-acute sequelae of SARS-CoV-2 infection",
+        "kind": "alternative"
+      },
+      {
+        "name": "post-acute COVID-19 syndrome",
+        "kind": "alternative"
+      },
+      {
+        "name": "post-COVID-19 condition",
+        "kind": "alternative"
+      },
+      {
+        "name": "PASC",
+        "kind": "abbreviation"
+      },
+      {
+        "name": "PACS",
+        "kind": "abbreviation"
+      },
+      {
+        "name": "PCC",
+        "kind": "abbreviation"
+      }
+    ],
+    "abbreviationContext": [
+      "COVID-19",
+      "COVID",
+      "SARS-CoV-2",
+      "post-COVID",
+      "Long COVID",
+      "post-acute sequelae of SARS-CoV-2 infection",
+      "post-acute COVID-19 syndrome",
+      "post-COVID condition",
+      "post-COVID-19 condition"
+    ]
+  },
+  "trialTerms": [
+    "COVID-19",
+    "SARS-CoV-2",
+    "Long COVID",
+    "post-COVID condition",
+    "post-COVID syndrome",
+    "post-acute sequelae of SARS-CoV-2 infection",
+    "post-acute COVID-19 syndrome",
+    "post-COVID-19 condition"
+  ],
+  "publicationTerms": [
+    "COVID-19",
+    "SARS-CoV-2",
+    "Long COVID",
+    "long-haul COVID",
+    "post-COVID condition",
+    "post-COVID syndrome",
+    "post-acute sequelae of SARS-CoV-2 infection",
+    "post-acute COVID-19 syndrome",
+    "post-COVID-19 condition"
+  ],
+  "relevanceTerms": [
+    "COVID-19",
+    "COVID",
+    "coronavirus disease 2019",
+    "SARS-CoV-2",
+    "Long COVID",
+    "long-haul COVID",
+    "post-COVID condition",
+    "post-COVID syndrome",
+    "post-acute sequelae of SARS-CoV-2 infection",
+    "post-acute COVID-19 syndrome",
+    "post-COVID-19 condition",
+    "COVID-19 vaccine",
+    "COVID-19 vaccination",
+    "COVID-19 variant",
+    "COVID-19 reinfection",
+    "COVID-19 prevention",
+    "COVID-19 treatment",
+    "COVID-19 clinical trial",
+    "COVID-19 research",
+    "post-exertional malaise after COVID",
+    "post-exertional symptom exacerbation after COVID",
+    "POTS after COVID",
+    "dysautonomia after COVID",
+    "cognitive dysfunction after COVID",
+    "fatigue after COVID"
+  ],
+  "topics": [
+    {
+      "id": "clinicalTrials",
+      "heading": "Clinical trials",
+      "description": "Registered studies of acute COVID-19 and Long COVID, including recruitment and reported results. A listing does not indicate eligibility or recommendation.",
+      "terms": [
+        "clinical trial",
+        "clinicaltrials.gov",
+        "recruiting",
+        "participant",
+        "study results"
+      ]
+    },
+    {
+      "id": "treatments",
+      "heading": "Acute COVID-19",
+      "description": "Variants, reinfection, prevention, vaccines, treatments and public-health guidance for acute COVID-19.",
+      "terms": [
+        "variant",
+        "reinfection",
+        "prevention",
+        "vaccine",
+        "vaccination",
+        "antiviral",
+        "treatment",
+        "SARS-CoV-2"
+      ]
+    },
+    {
+      "id": "research",
+      "heading": "Long COVID research",
+      "description": "Dedicated research into post-COVID-19 condition mechanisms, diagnosis, symptoms, rehabilitation and emerging interventions. Research findings do not establish a treatment.",
+      "terms": [
+        "Long COVID",
+        "post-COVID condition",
+        "mechanism",
+        "diagnosis",
+        "biomarker",
+        "rehabilitation",
+        "clinical trial"
+      ]
+    },
+    {
+      "id": "livingWithAls",
+      "heading": "Symptoms and care",
+      "description": "COVID-associated fatigue, post-exertional malaise, dysautonomia, POTS and cognitive difficulties, with explicit COVID context.",
+      "terms": [
+        "fatigue after COVID",
+        "post-exertional malaise after COVID",
+        "dysautonomia after COVID",
+        "POTS after COVID",
+        "cognitive dysfunction after COVID"
+      ]
+    },
+    {
+      "id": "advocacy",
+      "heading": "Awareness and support",
+      "description": "Patient-led information, peer support, awareness and advocacy resources.",
+      "terms": [
+        "Long Covid Support",
+        "Long Covid UK",
+        "Long COVID Alliance",
+        "patient support",
+        "awareness",
+        "advocacy"
+      ]
+    }
+  ],
+  "defaultTopics": [
+    "clinicalTrials",
+    "treatments",
+    "research",
+    "livingWithAls",
+    "advocacy"
+  ],
+  "sourceIds": [],
+  "donationLinks": [
+    {
+      "name": "Long Covid Support (UK)",
+      "detail": "Support UK patient-led peer support, information and advocacy.",
+      "url": "https://www.longcovid.org/get-involved/donate"
+    },
+    {
+      "name": "Long Covid SOS (UK)",
+      "detail": "Support advocacy, awareness and research efforts for people with Long Covid.",
+      "url": "https://www.longcovidsos.org/donate"
+    },
+    {
+      "name": "Long COVID Association (US)",
+      "detail": "Support US patient support programmes and Long COVID research.",
+      "url": "https://www.longcovidassoc.org/ways-to-help"
+    }
+  ],
+  "externalSources": []
+}

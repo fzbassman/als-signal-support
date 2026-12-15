@@ -253,6 +253,18 @@
       "asset": "assets/ConditionPacks/macular-degeneration.json",
       "packSha256": "144e8145cc177d8fda58135bf509335b129026312a90478d077ac5d289ec67d2",
       "signalSha256": "dcd56c46967af02fb19de6064868fa66640bdce47712b797f2ddbc019f25e261"
+    },
+    {
+      "id": "covid-19-long-covid",
+      "displayName": "COVID-19 & Long COVID",
+      "version": 1,
+      "packVersion": "1.0.0",
+      "signalVersion": "1.0.0",
+      "releaseVersion": "2026.12.1",
+      "minimumAppVersion": "1.0.0",
+      "asset": "assets/ConditionPacks/covid-19-long-covid.json",
+      "packSha256": "4e885c59d14b05d9e65e1a3738151cbdd4f61f47bddabcd6e118be84da767da4",
+      "signalSha256": "ccf923e8c19ddd469adf9619ee4524b4f0be5f1fc1794385b7bd6a6c1780bbb7"
     }
   ]
 }

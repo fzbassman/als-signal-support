@@ -169,6 +169,14 @@
       "minimumAppVersion": "1.0.0",
       "file": "thoracic-aortic-aneurysm.signal",
       "sha256": "d6379ba5065bd9d4e05ef8810d6545d656a6c4cf7cbf21cd90a654d032cf45dd"
+    },
+    {
+      "id": "covid-19-long-covid",
+      "version": "1.0.0",
+      "releaseVersion": "2026.12.1",
+      "minimumAppVersion": "1.0.0",
+      "file": "covid-19-long-covid.signal",
+      "sha256": "ccf923e8c19ddd469adf9619ee4524b4f0be5f1fc1794385b7bd6a6c1780bbb7"
     }
   ]
 }
