@@ -185,6 +185,14 @@
       "minimumAppVersion": "1.0.0",
       "file": "autism.signal",
       "sha256": "5585e48f1dc068ec63360cc7d4e21202f5426e8229977f05a8154778e479103a"
+    },
+    {
+      "id": "adhd",
+      "version": "1.0.0",
+      "releaseVersion": "2026.12.17",
+      "minimumAppVersion": "1.0.0",
+      "file": "adhd.signal",
+      "sha256": "b01448a8d08455a8ae93e7bedc8702764f6f10708abb08e658a8d56a96eb0ad9"
     }
   ]
 }

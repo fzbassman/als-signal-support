@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "releaseVersion": "2026.12.17",
+  "minimumAppVersion": "1.0.0",
+  "id": "adhd",
+  "displayName": "ADHD",
+  "browseCategories": ["neurodevelopmental"],
+  "description": "An information-discovery profile for attention-deficit/hyperactivity disorder across childhood and adulthood, including clinical trials, research, news and support. It does not diagnose or recommend treatment.",
+  "synopsis": {
+    "overview": "Attention-deficit/hyperactivity disorder (ADHD) is a neurodevelopmental condition involving persistent patterns of inattention and/or hyperactivity and impulsivity that can affect daily life. Presentations and support needs vary across people and life stages.",
+    "manifestations": "ADHD can involve difficulty sustaining attention, organizing tasks or managing time, as well as restlessness or acting impulsively. Some people have predominantly inattentive, predominantly hyperactive-impulsive or combined presentations; effects can continue into adult life.",
+    "management": "Assessment and support are individualized and may involve education, workplace or environmental adjustments, psychological support and clinician-guided care. This profile presents information and research and does not recommend a particular intervention.",
+    "outlook": "ADHD experiences and support needs differ. Symptoms and their effects may change with age and context, and many people benefit from appropriate support at school, work and in daily life.",
+    "reviewed": "2026-12-17",
+    "sources": [
+      {"name":"NHS: ADHD in children and young people","url":"https://www.nhs.uk/conditions/adhd-children-teenagers/"},
+      {"name":"NHS: ADHD in adults","url":"https://www.nhs.uk/conditions/adhd-adults/"},
+      {"name":"NIMH: ADHD in children and adults","url":"https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"},
+      {"name":"CDC: ADHD in adults","url":"https://www.cdc.gov/adhd/php/adults/index.html"},
+      {"name":"WHO ICD-11: ADHD (6A05)","url":"https://iris.who.int/bitstream/handle/10665/375767/9789240077263-eng.pdf"},
+      {"name":"ADHD UK: information and support","url":"https://adhduk.co.uk/"},
+      {"name":"ADHDadultUK: adult information and support","url":"https://www.adhdadult.uk/"},
+      {"name":"CHADD (US): children, adults and families","url":"https://chadd.org/"},
+      {"name":"ADDA (US): adult ADHD support","url":"https://add.org/"},
+      {"name":"ADHD Europe: member organizations","url":"https://adhdeurope.eu/our-members/"},
+      {"name":"ADHD Australia: support groups","url":"https://adhd.au/support-groups/"}
+    ]
+  },
+  "terminology": {
+    "canonicalName": "Attention-deficit/hyperactivity disorder",
+    "names": [
+      {"name":"ADHD","kind":"alternative"},
+      {"name":"attention deficit hyperactivity disorder","kind":"spellingVariant"},
+      {"name":"attention-deficit hyperactivity disorder","kind":"spellingVariant"},
+      {"name":"attention deficit disorder","kind":"historical"},
+      {"name":"attention-deficit disorder","kind":"historical"},
+      {"name":"hyperkinetic disorder","kind":"historical"}
+    ],
+    "abbreviationContext": ["ADHD", "attention deficit hyperactivity disorder", "attention-deficit/hyperactivity disorder", "attention deficit disorder", "hyperkinetic disorder"]
+  },
+  "trialTerms": ["ADHD", "attention-deficit/hyperactivity disorder", "attention deficit hyperactivity disorder", "attention deficit disorder", "hyperkinetic disorder"],
+  "publicationTerms": ["ADHD", "attention-deficit/hyperactivity disorder", "attention deficit hyperactivity disorder", "attention deficit disorder", "hyperkinetic disorder"],
+  "relevanceTerms": ["ADHD", "attention-deficit/hyperactivity disorder", "attention deficit hyperactivity disorder", "attention deficit disorder", "hyperkinetic disorder"],
+  "topics": [
+    {"id":"clinicalTrials","heading":"Clinical trials","description":"Registered ADHD studies, including recruitment status and reported results. A listing does not indicate eligibility or that a study is recommended.","terms":["ADHD clinical trial","ADHD study recruitment","ADHD trial results","attention deficit disorder clinical study"]},
+    {"id":"treatments","heading":"Care and support","description":"Research and information about assessment, individualized care, education, workplace adjustments and support across childhood and adult life.","terms":["ADHD care","ADHD support","ADHD treatment research","ADHD accommodations","ADHD rehabilitation"]},
+    {"id":"research","heading":"ADHD research","description":"Research on ADHD presentation, diagnosis, mechanisms, health, daily life and outcomes in children and adults.","terms":["ADHD research","ADHD study","attention deficit hyperactivity disorder research","hyperkinetic disorder study","ADD attention deficit disorder"]},
+    {"id":"genetics","heading":"Genetics and neurodevelopment","description":"Research into genetic, developmental and environmental factors associated with ADHD, without implying a single cause.","terms":["ADHD genetics","ADHD neurodevelopment","ADHD brain development","ADHD genomic study"]},
+    {"id":"livingWithAls","heading":"Living with ADHD","description":"Research and resources about daily life, education, employment, relationships and accessibility for people with ADHD.","terms":["adults living with ADHD","ADHD at work","ADHD at school","ADHD daily life","ADHD quality of life"]},
+    {"id":"caregiving","heading":"Families and supporters","description":"Resources for parents, carers and supporters of children and adults with ADHD, including transitions and family support.","terms":["ADHD family support","ADHD parent resources","ADHD carer support","ADHD transition to adulthood"]},
+    {"id":"advocacy","heading":"Awareness and advocacy","description":"Public awareness, disability rights, advocacy and community organizations supporting people with ADHD and their families.","terms":["ADHD advocacy","ADHD awareness","ADHD community support","ADHD disability rights"]}
+  ],
+  "defaultTopics": ["clinicalTrials","treatments","research","genetics","livingWithAls","caregiving","advocacy"],
+  "sourceIds": ["nih-research-matters","nih-news-releases","yahoo-health"],
+  "externalSources": [],
+  "donationLinks": [
+    {"name":"ADHD UK","detail":"UK charity supporting people affected by ADHD; direct donation page.","url":"https://adhduk.co.uk/donate-to-adhd-uk/"},
+    {"name":"ADHDadultUK","detail":"UK adult ADHD charity; direct donation page.","url":"https://www.adhdadult.uk/make-a-donation/"},
+    {"name":"CHADD","detail":"US nonprofit providing ADHD education, support and advocacy.","url":"https://chadd.org/donations/"},
+    {"name":"ADDA","detail":"US organization supporting adults with ADHD.","url":"https://add.org/donate/"},
+    {"name":"ADHD Australia","detail":"Australian ADHD organization; see ways to support its work.","url":"https://adhd.au/get-involved/"}
+  ]
+}

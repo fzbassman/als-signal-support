@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.0",
-  "releaseVersion": "2026.12.1",
+  "packVersion": "1.0.1",
+  "releaseVersion": "2026.12.2",
   "minimumAppVersion": "1.0.0",
   "id": "autism",
   "displayName": "Autism",
+  "browseCategories": ["neurodevelopmental"],
+  "coOccurringConditionIds": ["adhd", "intellectual-disability", "developmental-coordination-disorder"],
   "description": "An information-discovery profile for autism across childhood and adulthood, including trials, research, news and support. It does not diagnose, recommend therapies or interpret research.",
   "synopsis": {
     "overview": "Autism is a lifelong neurodevelopmental difference. Autistic people have varied ways of communicating and interacting, focused interests, and sensory experiences; each person's profile is distinct.",

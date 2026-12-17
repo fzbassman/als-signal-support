@@ -270,13 +270,27 @@
       "id": "autism",
       "displayName": "Autism",
       "version": 1,
-      "packVersion": "1.0.0",
+      "packVersion": "1.0.1",
       "signalVersion": "1.0.0",
-      "releaseVersion": "2026.12.1",
+      "releaseVersion": "2026.12.2",
       "minimumAppVersion": "1.0.0",
       "asset": "assets/ConditionPacks/autism.json",
-      "packSha256": "60e695c153d85efffe5e82c275d1090e3e416e2e9eb47ba488b6889e9537a261",
+      "browseCategories": ["neurodevelopmental"],
+      "packSha256": "11f2474d47b20c115901ee4ff1901f018312e7c1d32dcdf84173112bbb73f7b4",
       "signalSha256": "5585e48f1dc068ec63360cc7d4e21202f5426e8229977f05a8154778e479103a"
+    },
+    {
+      "id": "adhd",
+      "displayName": "ADHD",
+      "version": 1,
+      "packVersion": "1.0.0",
+      "signalVersion": "1.0.0",
+      "releaseVersion": "2026.12.17",
+      "minimumAppVersion": "1.0.0",
+      "asset": "assets/ConditionPacks/adhd.json",
+      "browseCategories": ["neurodevelopmental"],
+      "packSha256": "02a994470cd351617f131d3098bda6d4c99944d241a8cc372263471a2951a808",
+      "signalSha256": "b01448a8d08455a8ae93e7bedc8702764f6f10708abb08e658a8d56a96eb0ad9"
     }
   ]
 }
