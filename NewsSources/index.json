@@ -193,6 +193,14 @@
       "minimumAppVersion": "1.0.0",
       "file": "adhd.signal",
       "sha256": "b01448a8d08455a8ae93e7bedc8702764f6f10708abb08e658a8d56a96eb0ad9"
+    },
+    {
+      "id": "endometriosis",
+      "version": "1.0.0",
+      "releaseVersion": "2026.12.17",
+      "minimumAppVersion": "1.0.0",
+      "file": "endometriosis.signal",
+      "sha256": "250808c3705d4e5b73e2b8a2311e81ab44ae8471d10769846d8b8fdae417929e"
     }
   ]
 }

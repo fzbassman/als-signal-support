@@ -275,7 +275,9 @@
       "releaseVersion": "2026.12.2",
       "minimumAppVersion": "1.0.0",
       "asset": "assets/ConditionPacks/autism.json",
-      "browseCategories": ["neurodevelopmental"],
+      "browseCategories": [
+        "neurodevelopmental"
+      ],
       "packSha256": "11f2474d47b20c115901ee4ff1901f018312e7c1d32dcdf84173112bbb73f7b4",
       "signalSha256": "5585e48f1dc068ec63360cc7d4e21202f5426e8229977f05a8154778e479103a"
     },
@@ -288,9 +290,23 @@
       "releaseVersion": "2026.12.17",
       "minimumAppVersion": "1.0.0",
       "asset": "assets/ConditionPacks/adhd.json",
-      "browseCategories": ["neurodevelopmental"],
+      "browseCategories": [
+        "neurodevelopmental"
+      ],
       "packSha256": "02a994470cd351617f131d3098bda6d4c99944d241a8cc372263471a2951a808",
       "signalSha256": "b01448a8d08455a8ae93e7bedc8702764f6f10708abb08e658a8d56a96eb0ad9"
+    },
+    {
+      "id": "endometriosis",
+      "displayName": "Endometriosis",
+      "version": 1,
+      "packVersion": "1.0.0",
+      "signalVersion": "1.0.0",
+      "releaseVersion": "2026.12.17",
+      "minimumAppVersion": "1.0.0",
+      "asset": "assets/ConditionPacks/endometriosis.json",
+      "packSha256": "ec666326877ef0a1c5c9cb98d64a5550866637ed667290396b043187a312be10",
+      "signalSha256": "250808c3705d4e5b73e2b8a2311e81ab44ae8471d10769846d8b8fdae417929e"
     }
   ]
 }
