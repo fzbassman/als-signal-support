@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "releaseVersion": "2026.12.1",
+  "minimumAppVersion": "1.0.0",
+  "id": "autism",
+  "displayName": "Autism",
+  "description": "An information-discovery profile for autism across childhood and adulthood, including trials, research, news and support. It does not diagnose, recommend therapies or interpret research.",
+  "synopsis": {
+    "overview": "Autism is a lifelong neurodevelopmental difference. Autistic people have varied ways of communicating and interacting, focused interests, and sensory experiences; each person's profile is distinct.",
+    "manifestations": "Autistic traits and support needs vary between people and across settings and life stages. Some people need substantial daily support, while others need support in specific situations; co-occurring conditions may also affect wellbeing.",
+    "management": "There is no single approach for every autistic person. Individualized communication support, accommodations, accessible environments and services can support wellbeing and participation. This profile does not recommend a particular intervention.",
+    "outlook": "Autism is lifelong, while skills, circumstances and support needs can change over time. Experiences and outcomes differ widely; respectful, accessible support can be relevant in childhood, transition and adult life.",
+    "reviewed": "2026-12-17",
+    "sources": [
+      {"name":"WHO: Autism spectrum disorders","url":"https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders"},
+      {"name":"NHS: What is autism?","url":"https://www.nhs.uk/conditions/autism/what-is-autism/"},
+      {"name":"NHS: Autism in adults","url":"https://www.nhs.uk/conditions/autism/signs-in-adults/"},
+      {"name":"Autistic Self Advocacy Network (US): about and resources","url":"https://autisticadvocacy.org/about-asan/"},
+      {"name":"Autism Society of America (US): families, caregivers and autistic adult health resources","url":"https://autismsociety.org/resources/health-wellness/"},
+      {"name":"Autism Society of America (US): helpline and local support resources","url":"https://autismsociety.org/helpline/"},
+      {"name":"National Autistic Society (UK): autistic adults","url":"https://www.autism.org.uk/what-we-do/autistic-adults"},
+      {"name":"Autistic UK: adult peer support","url":"https://www.autisticuk.org/peersupport"},
+      {"name":"NHS Autism Central (UK): families and supporters","url":"https://www.autismcentral.nhs.uk/"}
+    ]
+  },
+  "terminology": {
+    "canonicalName": "Autism",
+    "names": [
+      {"name":"autism","kind":"canonical"},
+      {"name":"autistic","kind":"alternative"},
+      {"name":"autism spectrum disorder","kind":"alternative"},
+      {"name":"autism spectrum condition","kind":"regional","locale":"en-GB"},
+      {"name":"Asperger syndrome","kind":"historical"},
+      {"name":"Asperger's syndrome","kind":"historical"},
+      {"name":"Asperger disorder","kind":"historical"},
+      {"name":"PDD-NOS","kind":"historical"},
+      {"name":"pervasive developmental disorder not otherwise specified","kind":"historical"},
+      {"name":"ASD","kind":"abbreviation"}
+    ],
+    "abbreviationContext": ["autism", "autistic", "autism spectrum disorder", "autism spectrum condition"]
+  },
+  "trialTerms": ["autism", "autistic", "autism spectrum disorder", "autism spectrum condition", "Asperger syndrome", "Asperger's syndrome", "PDD-NOS", "pervasive developmental disorder not otherwise specified", "ASD"],
+  "publicationTerms": ["autism", "autistic", "autism spectrum disorder", "autism spectrum condition", "Asperger syndrome", "Asperger's syndrome", "Asperger disorder", "PDD-NOS", "pervasive developmental disorder not otherwise specified", "ASD"],
+  "relevanceTerms": ["autism", "autistic", "autism spectrum disorder", "autism spectrum condition", "Asperger syndrome", "Asperger's syndrome", "Asperger disorder", "PDD-NOS", "pervasive developmental disorder not otherwise specified"],
+  "topics": [
+    {"id":"clinicalTrials","heading":"Clinical trials","description":"Registered autism studies, including study purpose, recruitment status and reported results. A listing does not indicate eligibility or that a study is recommended.","terms":["autism clinical trial","autistic participants research study","autism study recruitment","autism trial results","autism research registry"],"termDefinitions":{"autistic participants research study":"A research study that explicitly identifies autistic participants; the phrase is a discovery term, not an eligibility assessment."}},
+    {"id":"treatments","heading":"Support and services","description":"Research and information about individualized communication support, accommodations, education, health services and rehabilitation across the lifespan.","terms":["autism support","autism services","communication support","reasonable accommodations","autism rehabilitation","individualized support"]},
+    {"id":"research","heading":"Autism research","description":"Research on autism across development and adult life, including neurodevelopment, measurement, participation, health and quality of life.","terms":["autism research","autistic people study","autism diagnosis research","autism health research","autism quality of life","ASD","PDD-NOS","Asperger syndrome"],"termDefinitions":{"ASD":"An abbreviation for autism spectrum disorder; this pack treats it as relevant only when nearby text also establishes the autism meaning.","PDD-NOS":"A historical diagnostic label, expanded as pervasive developmental disorder not otherwise specified, used in older autism-related records.","Asperger syndrome":"A historical diagnostic label now generally included within the autism spectrum; retained here to find older records."}},
+    {"id":"genetics","heading":"Genetics and neurodevelopment","description":"Research on genetic, developmental and environmental factors associated with autism, without implying a single cause or a way to prevent autism.","terms":["autism genetics","autism neurodevelopment","autism brain development","autism genomic study","autism developmental research"]},
+    {"id":"livingWithAls","heading":"Autistic life, education and work","description":"Information and research about autistic people's daily lives, identity, accessibility, education, employment, relationships and independent living.","terms":["autistic adults","autistic identity","autism accessibility","autism employment","autism education","independent living autism"]},
+    {"id":"caregiving","heading":"Families and supporters","description":"Resources and research for families, carers and other supporters of autistic children and adults, including transitions and family support.","terms":["autism family support","autism parent resources","autism carer support","autism transition to adulthood","autistic child family services"]},
+    {"id":"advocacy","heading":"Acceptance, rights and advocacy","description":"Autistic-led advocacy, disability rights, public awareness, accessibility and community organizations across regions and age groups.","terms":["autistic self advocacy","autism acceptance","autism disability rights","autism awareness","autism advocacy organizations"]}
+  ],
+  "defaultTopics": ["clinicalTrials","treatments","research","genetics","livingWithAls","caregiving","advocacy"],
+  "sourceIds": ["nih-research-matters","nih-news-releases","johns-hopkins-hub","rnz-world","yahoo-health","london-standard","lifearc"],
+  "externalSources": [
+    {"id":"medicinenet-neurology-autism","name":"MedicineNet · Neurology","url":"https://www.medicinenet.com/rss/general/neurology.xml","category":"research","kind":"headlineOnly","enabledByDefault":false,"rightsStatus":"Express RSS syndication permission; broad neurology channel","sourceDetails":{"publisher":"MedicineNet / WebMD LLC","classification":"Broad neurology RSS; locally filtered","reviewed":"17 December 2026","fields_displayed":"Exact headline, publication date, source attribution and outbound link only","permission":"MedicineNet encourages website syndication of its RSS feeds when the entire article is not posted and proper attribution and links are supplied.","commercial_use":"Permitted for RSS syndication subject to the publisher's stated conditions; broader content use is not included.","attribution":"Credit MedicineNet and link to the original article.","termsUrl":"https://www.medicinenet.com/rss_feeds_and_news_syndication/info.htm","rights_or_corrections_contact":"https://www.medicinenet.com/about_us/info.htm","notes":"Disabled broad neurology feed, locally filtered for explicit autism terminology; no summary, image or article body is stored or displayed."}}
+  ],
+  "donationLinks": [
+    {"name":"National Autistic Society (UK)","detail":"UK charity supporting autistic people and families; verified direct donation page.","url":"https://www.autism.org.uk/get-involved/donate"},
+    {"name":"Autism Society of America (US)","detail":"US nonprofit supporting autistic people, families, education, advocacy and community services.","url":"https://autismsociety.org/donate/"},
+    {"name":"Autistica (UK research charity)","detail":"UK autism research charity; donation supports research rather than direct support services.","url":"https://www.autistica.org.uk/donate/donate"}
+  ]
+}

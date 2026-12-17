@@ -177,6 +177,14 @@
       "minimumAppVersion": "1.0.0",
       "file": "covid-19-long-covid.signal",
       "sha256": "ccf923e8c19ddd469adf9619ee4524b4f0be5f1fc1794385b7bd6a6c1780bbb7"
+    },
+    {
+      "id": "autism",
+      "version": "1.0.0",
+      "releaseVersion": "2026.12.1",
+      "minimumAppVersion": "1.0.0",
+      "file": "autism.signal",
+      "sha256": "5585e48f1dc068ec63360cc7d4e21202f5426e8229977f05a8154778e479103a"
     }
   ]
 }

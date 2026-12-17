@@ -265,6 +265,18 @@
       "asset": "assets/ConditionPacks/covid-19-long-covid.json",
       "packSha256": "4e885c59d14b05d9e65e1a3738151cbdd4f61f47bddabcd6e118be84da767da4",
       "signalSha256": "ccf923e8c19ddd469adf9619ee4524b4f0be5f1fc1794385b7bd6a6c1780bbb7"
+    },
+    {
+      "id": "autism",
+      "displayName": "Autism",
+      "version": 1,
+      "packVersion": "1.0.0",
+      "signalVersion": "1.0.0",
+      "releaseVersion": "2026.12.1",
+      "minimumAppVersion": "1.0.0",
+      "asset": "assets/ConditionPacks/autism.json",
+      "packSha256": "60e695c153d85efffe5e82c275d1090e3e416e2e9eb47ba488b6889e9537a261",
+      "signalSha256": "5585e48f1dc068ec63360cc7d4e21202f5426e8229977f05a8154778e479103a"
     }
   ]
 }
