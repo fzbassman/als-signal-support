@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "endometriosis",
+  "displayName": "Endometriosis",
+  "description": "An information-discovery profile for endometriosis, including named disease subtypes, public trial records, research metadata and carefully filtered news. It does not provide medical advice, recommend studies or treatments, assess eligibility, or interpret findings.",
+  "terminology": {
+    "canonicalName": "Endometriosis",
+    "names": [
+      {
+        "name": "endometriosis",
+        "kind": "canonical"
+      },
+      {
+        "name": "endometrioma",
+        "kind": "alternative"
+      },
+      {
+        "name": "ovarian endometrioma",
+        "kind": "alternative"
+      },
+      {
+        "name": "deep endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "deep infiltrating endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "deeply infiltrating endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "superficial peritoneal endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "peritoneal endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "bowel endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "bladder endometriosis",
+        "kind": "alternative"
+      },
+      {
+        "name": "thoracic endometriosis",
+        "kind": "alternative"
+      }
+    ],
+    "abbreviationContext": []
+  },
+  "trialTerms": [
+    "Endometriosis",
+    "deep endometriosis",
+    "deep infiltrating endometriosis",
+    "ovarian endometrioma",
+    "endometrioma"
+  ],
+  "publicationTerms": [
+    "endometriosis",
+    "deep endometriosis",
+    "deep infiltrating endometriosis",
+    "ovarian endometrioma",
+    "endometrioma",
+    "superficial peritoneal endometriosis",
+    "bowel endometriosis",
+    "thoracic endometriosis"
+  ],
+  "pubMedMeshTerms": [
+    "Endometriosis"
+  ],
+  "relevanceTerms": [
+    "endometriosis",
+    "endometrioma",
+    "ovarian endometrioma",
+    "deep endometriosis",
+    "deep infiltrating endometriosis",
+    "deeply infiltrating endometriosis",
+    "superficial peritoneal endometriosis",
+    "peritoneal endometriosis",
+    "bowel endometriosis",
+    "bladder endometriosis",
+    "thoracic endometriosis"
+  ],
+  "synopsis": {
+    "overview": "Endometriosis is a chronic condition in which tissue similar to the lining of the uterus is found elsewhere in the body. It can affect people from adolescence through adulthood and may involve pelvic or other sites.",
+    "manifestations": "Experiences vary. Painful or heavy periods, pelvic pain, pain with sex, bowel or bladder symptoms, fatigue and difficulty conceiving are reported; some people have few or no symptoms. Named forms include superficial peritoneal, ovarian endometrioma and deep endometriosis.",
+    "management": "Care may include symptom assessment, pain management, hormonal medicines, surgery or fertility support according to a person's circumstances and preferences. Research continues, and this profile does not recommend a treatment or substitute for clinical care.",
+    "outlook": "Symptoms and effects on daily life vary, and symptoms can recur or change over time. Endometriosis is generally managed as a long-term condition; research is ongoing into causes, diagnosis and care.",
+    "reviewed": "2026-12-17",
+    "sources": [
+      {
+        "name": "WHO: Endometriosis",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+      },
+      {
+        "name": "NHS: Endometriosis",
+        "url": "https://www.nhs.uk/conditions/endometriosis/"
+      },
+      {
+        "name": "NICHD: Endometriosis",
+        "url": "https://www.nichd.nih.gov/health/topics/factsheets/endometriosis"
+      },
+      {
+        "name": "NICE guideline NG73: Endometriosis",
+        "url": "https://www.nice.org.uk/guidance/ng73"
+      },
+      {
+        "name": "Endometriosis UK: Support groups",
+        "url": "https://www.endometriosis-uk.org/support-groups"
+      },
+      {
+        "name": "Endometriosis Foundation of America",
+        "url": "https://www.endofound.org/"
+      },
+      {
+        "name": "Worldwide endometriosis support groups",
+        "url": "https://endometriosis.org/support/support-groups/"
+      }
+    ]
+  },
+  "topics": [
+    {
+      "id": "clinicalTrials",
+      "heading": "Clinical trials",
+      "description": "Registered endometriosis studies, their recruitment status, progress and reported results. A listing does not indicate eligibility or that a study is recommended.",
+      "terms": [
+        "endometriosis clinical trial",
+        "endometrioma clinical trial",
+        "deep infiltrating endometriosis trial",
+        "study recruitment",
+        "trial results"
+      ]
+    },
+    {
+      "id": "treatments",
+      "heading": "Treatments and care",
+      "description": "Research and reporting on endometriosis symptom management, medicines, surgery, fertility care and multidisciplinary services.",
+      "terms": [
+        "endometriosis treatment",
+        "endometriosis pain management",
+        "endometriosis surgery",
+        "hormonal treatment",
+        "fertility care"
+      ]
+    },
+    {
+      "id": "research",
+      "heading": "Research",
+      "description": "Research on endometriosis mechanisms, diagnosis, biomarkers, symptoms, quality of life and care outcomes.",
+      "terms": [
+        "endometriosis research",
+        "endometriosis mechanisms",
+        "endometriosis diagnosis",
+        "endometriosis biomarker",
+        "endometriosis quality of life"
+      ]
+    },
+    {
+      "id": "genetics",
+      "heading": "Causes and biology",
+      "description": "Studies of endometriosis biology, genetics, immune processes, disease subtypes and factors associated with onset or progression.",
+      "terms": [
+        "endometriosis genetics",
+        "endometriosis biology",
+        "endometriosis immune",
+        "endometriosis risk factors",
+        "endometriosis pathogenesis"
+      ]
+    },
+    {
+      "id": "livingWithAls",
+      "heading": "Living with endometriosis",
+      "description": "Information and research about symptoms, daily life, pain, wellbeing, work, education and quality of life with endometriosis.",
+      "terms": [
+        "living with endometriosis",
+        "endometriosis symptoms",
+        "endometriosis pain",
+        "endometriosis fatigue",
+        "endometriosis quality of life"
+      ]
+    },
+    {
+      "id": "caregiving",
+      "heading": "Support and care",
+      "description": "Patient and family support, peer communities, access to services and practical resources across the life course.",
+      "terms": [
+        "endometriosis support",
+        "endometriosis support group",
+        "endometriosis patient resources",
+        "endometriosis family support",
+        "endometriosis care"
+      ]
+    },
+    {
+      "id": "advocacy",
+      "heading": "Advocacy and awareness",
+      "description": "Endometriosis awareness, patient advocacy, education, policy, charitable activity and efforts to improve research and care access.",
+      "terms": [
+        "endometriosis awareness",
+        "endometriosis advocacy",
+        "endometriosis charity",
+        "endometriosis research funding",
+        "endometriosis campaign"
+      ]
+    }
+  ],
+  "defaultTopics": [
+    "clinicalTrials",
+    "treatments",
+    "research",
+    "genetics",
+    "livingWithAls",
+    "caregiving",
+    "advocacy"
+  ],
+  "sourceIds": [
+    "nih-research-matters",
+    "nih-news-releases",
+    "yahoo-health"
+  ],
+  "donationLinks": [
+    {
+      "name": "Endometriosis UK",
+      "detail": "Donations support information, advocacy, research, helplines and support services in the UK.",
+      "url": "https://www.endometriosis-uk.org/civicrm/contribute/transact?id=2&reset=1"
+    },
+    {
+      "name": "Endometriosis Foundation of America",
+      "detail": "Donations support research, education, awareness and patient advocacy in the United States.",
+      "url": "https://give.endofound.org/campaign/800193/donate"
+    },
+    {
+      "name": "Endometriosis Association",
+      "detail": "US-based education, support and research programmes for people affected by endometriosis.",
+      "url": "https://endometriosisassn.org/donate-endometriosisassociation/"
+    }
+  ],
+  "packVersion": "1.0.0",
+  "releaseVersion": "2026.12.17",
+  "externalSources": []
+}
